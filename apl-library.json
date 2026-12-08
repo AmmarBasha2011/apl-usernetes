@@ -1,0 +1,20 @@
+{
+  "name": "usernetes",
+  "package": "usernetes",
+  "version": "1.0.0",
+  "title": "مكتبة usernetes — مكتبة usernetes للغة APL للغة APL",
+  "description": "مكتبة usernetes للغة APL. كلمات عربية للغة APL تلف حزمة usernetes.",
+  "entry": "usernetes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "usernetes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "usernetes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-usernetes"
+}
